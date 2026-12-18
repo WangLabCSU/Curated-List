@@ -217,6 +217,7 @@
 - [crsh/citr: RStudio Addin to Insert Markdown Citations](https://github.com/crsh/citr)
 - [Doc2X](https://doc2x.noedgeai.com/) - PDF、扫描件和图片转换为 Word、Markdown、LaTeX，识别公式与表格并支持文档翻译；网页需账号，有有限免费用量与付费升级，云端处理，API 独立收费。
 - [frankgenome/DataColor: DataColor: Unveiling Biological Data Relationships through Distinctive Color Mapping](https://github.com/frankgenome/DataColor)
+- [Health Vietnam Clinical & Research Toolkit](https://github.com/healthvietnam/healthvietnam.com) - 面向医学问答、营养与临床参考的开源技能库（5 个 CC BY 4.0 `SKILL.md` 技能）与免鉴权只读 Remote MCP（`https://healthvietnam.com/mcp`），含 16 项 WHO 亚太体格/临床计算器与 15 语言医学指南目录；免费使用，公开查询请勿提交个人隐私或可识别 PHI。
 - [iLabPlus智慧实验室](https://www.ilab.cn/)
 - [kaixindelele/ChatPaper: Use ChatGPT to summarize the arXiv papers. 全流程加速科研，利用chatgpt进行论文总结+润色+审稿+审稿回复](https://github.com/kaixindelele/ChatPaper)
 - [leovan/SciHubEVA: A Cross Platform Sci-Hub GUI Application](https://github.com/leovan/SciHubEVA)
